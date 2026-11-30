@@ -48,6 +48,27 @@ dialog{width:min(580px,calc(100% - 28px));max-height:78vh;max-height:78dvh;overf
   flex: 0 0 2.35rem;
 }
 
+.run-filters input,
+.run-pagination button {
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: white;
+  padding: 5px 8px;
+}
+
+.run-filters input { max-width: 100%; }
+
+.run-pagination {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  align-items: center;
+  margin: 12px 0 5px;
+  font-size: .85rem;
+}
+
+.run-pagination button:disabled { opacity: .55; cursor: default; }
+
 .prompt-messages {
   display: grid;
   gap: 8px;

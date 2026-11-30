@@ -109,9 +109,55 @@
     }, {passive: true});
     addEventListener('resize', setActive);
   }
-  const bar=document.querySelector('.run-filters');
-  if(bar){const table=document.querySelector('.run-table'), rows=[...document.querySelectorAll('#run-rows tr')],flow=bar.querySelector('#flow'),state=bar.querySelector('#state');
-    bar.hidden=false;
-    function filter(open){let n=0;for(const row of rows){row.hidden=Boolean(flow.value&&row.dataset.flow!==flow.value||state.value&&row.dataset.state!==state.value);if(!row.hidden)n++;}bar.querySelector('output').textContent=n+' de '+rows.length+' ejecuciones';if(open)table.open=true;}
-    bar.addEventListener('change',()=>filter(true));filter(false);}
+  const filters = document.querySelector('.run-filters');
+  if (filters) {
+    const table = document.querySelector('.run-table');
+    const rows = [...table.querySelectorAll('#run-rows tr')];
+    const flow = filters.querySelector('#flow');
+    const state = filters.querySelector('#state');
+    const branchQuery = filters.querySelector('#run-query');
+    const pagination = table.querySelector('.run-pagination');
+    const previous = pagination.querySelector('[data-prev]');
+    const next = pagination.querySelector('[data-next]');
+    const pageSize = 50;
+    let page = 0;
+    let matches = rows;
+
+    function renderPage() {
+      const totalPages = Math.ceil(matches.length / pageSize);
+      const shown = new Set(matches.slice(page * pageSize, (page + 1) * pageSize));
+      for (const row of rows) row.hidden = !shown.has(row);
+      pagination.querySelector('span').textContent = matches.length
+        ? 'Página ' + (page + 1) + ' de ' + totalPages
+        : 'No hay ejecuciones que coincidan';
+      previous.disabled = page === 0;
+      next.disabled = page + 1 >= totalPages;
+    }
+
+    function updateFilters() {
+      const search = normal(branchQuery.value.trim());
+      matches = rows.filter(row => (!flow.value || row.dataset.flow === flow.value)
+        && (!state.value || row.dataset.state === state.value)
+        && (!search || normal(row.dataset.query).includes(search)));
+      filters.querySelector('output').textContent = matches.length + ' de ' + rows.length + ' ejecuciones';
+      page = 0;
+      renderPage();
+    }
+
+    filters.hidden = false;
+    pagination.hidden = false;
+    filters.addEventListener('input', () => {
+      table.open = true;
+      updateFilters();
+    });
+    previous.addEventListener('click', () => {
+      page -= 1;
+      renderPage();
+    });
+    next.addEventListener('click', () => {
+      page += 1;
+      renderPage();
+    });
+    updateFilters();
+  }
 })();

@@ -11,7 +11,7 @@ Sitio estático en español para acompañar el Trabajo de Integración Curricula
 ## Contenido y mantenimiento
 
 - `configuracion.html`, `ejecuciones.html`, `operacion.html`, `ia.html` contienen los apartados y las anclas. Los enlaces al código apuntan a una revisión fija del proyecto.
-- `datos/ejecuciones.csv` contiene el último intento de 48 ejecuciones. `datos/mediciones.csv` contiene 12 despliegues satisfactorios. Los tiempos se expresan en segundos y las horas en UTC. Una celda vacía indica una medición que no aplica a ese entorno.
+- Los CSV de `datos/` reúnen el último intento de 949 ejecuciones, 1122 trabajos de despliegue y 368 mediciones por etapa. Las horas se expresan en UTC y las duraciones en segundos. La fecha de corte es el 30 de noviembre de 2026.
 - `assets/evidencia/` conserva las capturas y gráficas citadas. Las imágenes pueden abrirse desde sus fichas. Se pueden añadir nuevas figuras en el apartado correspondiente con un pie que identifique su procedencia.
 - `assets/indice.js` es el índice de búsqueda. Si se cambia un título o un identificador de sección, actualice el índice y conserve enlaces permanentes en la medida de lo posible.
 - La tipografía DM Sans se sirve localmente. Su licencia está en `assets/fonts/OFL.txt`.
