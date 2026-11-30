@@ -1,1 +1,251 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Solicitudes conservadas, decisiones del equipo y verificación de las propuestas."><meta name="theme-color" content="#faf9fd"><title>Uso de IA · KOSMO Lite</title><link rel="icon" href="assets/kosmo.png"><link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/site.css"><script defer src="assets/indice.js"></script><script defer src="assets/site.js"></script></head><body><a class="skip" href="#principal">Saltar al contenido</a><header class="header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="KOSMO Lite, portada"><img width="33" height="33" src="assets/kosmo.png" alt=""><span>KOSMO <b>Lite</b></span></a><span class="brand-sep"></span><span class="brand-note">Archivo DevOps</span><nav aria-label="Principal"><a class="nav-home " href="index.html" >Portada</a><a href="index.html#anexos">Anexos</a><a class="nav-repo" href="https://github.com/CesarPantoja1/KOSMO-lite">Repositorio <svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H5v14h14v-4m-7-11h8v8m0-8L10 14"/></svg></a></nav><button class="search-launch" hidden type="button" aria-label="Buscar en los anexos"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Buscar</span><kbd>/</kbd></button></div></header><main class="cielo" id="principal"><div class="wrap crumbs"><a href="index.html">Portada</a><span>/</span><a href="index.html#anexos">Anexos</a><span>/</span>Anexo IV</div><div class="wrap docs-layout"><aside><details class="docnav" open><summary>Contenido del archivo</summary><nav aria-label="Colecciones"><a href="configuracion.html" ><span>I</span>Configuración técnica</a><a href="ejecuciones.html" ><span>II</span>Ejecuciones y datos</a><a href="operacion.html" ><span>III</span>Evidencia operativa</a><a href="ia.html" aria-current="page"><span>IV</span>Uso de IA</a></nav><div class="toc-title">En este anexo</div><nav class="toc" aria-label="Apartados"><a href="#automatizacion" data-section="automatizacion"><small>IV.1</small>Configuración y automatización</a><a href="#fallos" data-section="fallos"><small>IV.2</small>Diagnóstico de fallos</a><a href="#datos" data-section="datos"><small>IV.3</small>Procesamiento de datos y figuras</a><a href="#revision" data-section="revision"><small>IV.4</small>Revisión humana de las propuestas</a></nav></details></aside><div class="article"><header class="article-title"><div class="kicker"><span class="symbol"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3.5h16a1.5 1.5 0 0 1 1.5 1.5v11a1.5 1.5 0 0 1-1.5 1.5H9L4 21v-3.5H3.5A1.5 1.5 0 0 1 2 16V5a1.5 1.5 0 0 1 2-1.5Z"/><path d="m7 8 3 2.5L7 13m6 0h4"/></svg></span> Anexo IV</div><h1>Uso de IA</h1><p>Solicitudes conservadas, decisiones del equipo y verificación de las propuestas.</p></header><section class="doc-section" id="automatizacion"><header><span class="sec-num">IV.1</span><h2>Configuración y automatización</h2><a class="permalink" href="#automatizacion" aria-label="Enlace directo a Configuración y automatización"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a></header><p>Para documentar la intervención de la IA se conservaron extractos de las solicitudes del equipo. El siguiente corresponde a la revisión de la presentación visual de CI. El objetivo era distinguir los controles paralelos por componente y reconocer en qué grupo falló una comprobación.</p><blockquote>juntar en un solo grupo a backend test y backend simple, luego en otro grupo solo el frontend</blockquote><p>La agrupación visual puede afectar la forma en que GitHub presenta los trabajos. La comprobación técnica consiste en comprobar que el resumen sigue reflejando el fallo que debe impedir el avance.</p><div class="sources"><a href="https://github.com/CesarPantoja1/KOSMO-lite/actions/runs/45416297531/job/138523424479">Trabajo fallido del backend</a><a href="configuracion.html#pipelines">Criterios de CI del componente</a></div></section><section class="doc-section" id="fallos"><header><span class="sec-num">IV.2</span><h2>Diagnóstico de fallos</h2><a class="permalink" href="#fallos" aria-label="Enlace directo a Diagnóstico de fallos"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a></header><p>Durante la revisión de Grafana se pidió interpretar el contador de errores. La duda surgió al observar actividad cuando aparentemente nadie estaba probando la aplicación.</p><blockquote>Si tú piensas que esa métrica está bien, pues la dejamos ahí. Pero si es que piensas que está mal, si la corriges por favor</blockquote><p>El número que muestra un panel necesita una unidad, una ventana temporal y un filtro. El tablero revisado cuenta respuestas HTTP 5xx registradas por el backend en quince minutos. El extracto documenta la pregunta; el valor concreto de aquel momento no se presenta como una medición de usuarios.</p><div class="sources"><a href="https://github.com/CesarPantoja1/KOSMO-lite/blob/7a8348a5fb9d0d2f7bfba06b159a9d93228b571e/observability/grafana/provisioning/dashboards/overview-agentes.json">Consulta del tablero de la API</a><a href="operacion.html#diagnostico">Cómo leer los registros</a></div></section><section class="doc-section" id="datos"><header><span class="sec-num">IV.3</span><h2>Procesamiento de datos y figuras</h2><a class="permalink" href="#datos" aria-label="Enlace directo a Procesamiento de datos y figuras"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a></header><p>La selección inicial de ejemplos se amplió a una ventana de fechas definida para que el lector pueda reconstruir los recuentos. La solicitud original dejaba abierta la selección de muestras.</p><blockquote>Lo de las muestras de ejecuciones era solo borrador, tu mira las que necesites y quieras sacar.</blockquote><p>El resultado se puede contrastar con los dos CSV del anexo II. El primero conserva la ejecución y el último intento. El segundo enlaza cada instalación satisfactoria con sus trabajos de despliegue y prueba pública. Las cifras del gráfico proceden de las marcas de tiempo de esos trabajos.</p><div class="sources"><a href="ejecuciones.html#muestra">Revisar los datos</a><a href="ejecuciones.html#duraciones">Consultar las duraciones</a></div></section><section class="doc-section" id="revision"><header><span class="sec-num">IV.4</span><h2>Revisión humana de las propuestas</h2><a class="permalink" href="#revision" aria-label="Enlace directo a Revisión humana de las propuestas"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a></header><p>El responsable del componente revisó la legibilidad del flujo y la interpretación de sus resultados. Los textos entre comillas son extractos de solicitudes conservadas. La explicación que acompaña a cada uno identifica el caso y dónde comprobarlo.</p><div class="table-wrap" role="region" aria-label="Propuesta revisada / Criterio humano / Evidencia de contraste" tabindex="0"><table><thead><tr><th scope="col">Propuesta revisada</th><th scope="col">Criterio humano</th><th scope="col">Evidencia de contraste</th></tr></thead><tbody><tr><td>Agrupar los trabajos de CI</td><td>Conservar los nombres backend y frontend y comprobar que el resumen recoja los fallos.</td><td>Trabajo de pruebas del PR 106 y resultado del resumen de CI.</td></tr><tr><td>Interpretar el contador de errores</td><td>Distinguir una petición fallida de una persona afectada.</td><td>Consulta del tablero y registros del backend en el mismo intervalo.</td></tr><tr><td>Describir los resultados</td><td>Permitir que otro lector recalcule las duraciones.</td><td>Intento de cada ejecución y marcas de tiempo de los trabajos.</td></tr></tbody></table></div><p>Estos ejemplos documentan el uso de IA durante la revisión del componente y del escrito. El repositorio consultado conserva los flujos y sus configuraciones. Para los prompts que hubieran intervenido en el aprovisionamiento inicial queda pendiente localizar un registro original antes de atribuirles esa intervención.</p></section><a class="next-page" href="index.html#anexos"><small>Portada</small><strong>Volver al índice de anexos</strong></a></div></div></main><footer><div class="wrap foot"><div><a class="brand" href="index.html" aria-label="KOSMO Lite, portada"><img width="33" height="33" src="assets/kosmo.png" alt=""><span>KOSMO <b>Lite</b></span></a><p>Escuela Politécnica Nacional · Ingeniería de Software</p></div><div class="foot-right"><span>Trabajo de Integración Curricular · 2026</span><a href="#principal">Volver al inicio de la página ↑</a></div></div></footer><dialog id="buscar" aria-labelledby="titulo-buscar"><div class="dialog-head"><h2 id="titulo-buscar">Buscar en los anexos</h2><button type="button" class="dialog-close" aria-label="Cerrar búsqueda"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div><label class="field"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="consulta" type="search" placeholder="Busca un apartado, herramienta o ejecución…" aria-label="Término de búsqueda" autocomplete="off"></label><p id="search-count" aria-live="polite"></p><ul id="hits"></ul></dialog></body></html>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Consultas para investigar la configuración, el despliegue y la operación de KOSMO Lite."><meta name="theme-color" content="#faf9fd"><title>Uso de IA · KOSMO Lite</title><link rel="icon" href="assets/kosmo.png"><link rel="preload" href="assets/fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="assets/site.css"><script defer src="assets/indice.js"></script><script defer src="assets/site.js"></script></head><body><a class="skip" href="#principal">Saltar al contenido</a><header class="header"><div class="wrap header-inner"><a class="brand" href="index.html" aria-label="KOSMO Lite, portada"><img width="33" height="33" src="assets/kosmo.png" alt=""><span>KOSMO <b>Lite</b></span></a><span class="brand-sep"></span><span class="brand-note">Archivo DevOps</span><nav aria-label="Principal"><a class="nav-home " href="index.html" >Portada</a><a href="index.html#anexos">Anexos</a><a class="nav-repo" href="https://github.com/CesarPantoja1/KOSMO-lite">Repositorio <svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H5v14h14v-4m-7-11h8v8m0-8L10 14"/></svg></a></nav><button class="search-launch" hidden type="button" aria-label="Buscar en los anexos"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><span>Buscar</span><kbd>/</kbd></button></div></header><main class="cielo" id="principal"><div class="wrap crumbs"><a href="index.html">Portada</a><span>/</span><a href="index.html#anexos">Anexos</a><span>/</span>Anexo IV</div><div class="wrap docs-layout"><aside><details class="docnav" open><summary>Contenido del archivo</summary><nav aria-label="Colecciones"><a href="configuracion.html" ><span>I</span>Configuración técnica</a><a href="ejecuciones.html" ><span>II</span>Ejecuciones y datos</a><a href="operacion.html" ><span>III</span>Evidencia operativa</a><a href="ia.html" aria-current="page"><span>IV</span>Uso de IA</a></nav><div class="toc-title">En este anexo</div><nav class="toc" aria-label="Apartados">
+  <a href="#automatizacion" data-section="automatizacion"><small>IV.1</small>Pipeline de integración continua</a>
+  <a href="#prompt-reglas-pr" data-section="prompt-reglas-pr"><small>IV.2</small>Reglas de pull requests en GitHub</a>
+  <a href="#prompt-azure-boards" data-section="prompt-azure-boards"><small>IV.3</small>Trazabilidad con Azure Boards</a>
+  <a href="#prompt-ci-entrega" data-section="prompt-ci-entrega"><small>IV.4</small>Imágenes en GitHub Container Registry</a>
+  <a href="#prompt-ec2" data-section="prompt-ec2"><small>IV.5</small>Encendido de staging en AWS EC2</a>
+  <a href="#prompt-iam" data-section="prompt-iam"><small>IV.6</small>Roles y permisos de AWS IAM</a>
+  <a href="#prompt-grupo-seguridad" data-section="prompt-grupo-seguridad"><small>IV.7</small>Grupo de seguridad de EC2</a>
+  <a href="#prompt-ssh" data-section="prompt-ssh"><small>IV.8</small>Acceso SSH y apagado de staging</a>
+  <a href="#prompt-secretos" data-section="prompt-secretos"><small>IV.9</small>Secretos y variables de GitHub Actions</a>
+  <a href="#prompt-oracle" data-section="prompt-oracle"><small>IV.10</small>Despliegue en Oracle Cloud</a>
+  <a href="#prompt-aprobacion" data-section="prompt-aprobacion"><small>IV.11</small>Aprobación del despliegue en producción</a>
+  <a href="#prompt-nginx" data-section="prompt-nginx"><small>IV.12</small>Dominios, Cloudflare y Nginx</a>
+  <a href="#prompt-render" data-section="prompt-render"><small>IV.13</small>Backend de desarrollo en Render</a>
+  <a href="#prompt-vercel" data-section="prompt-vercel"><small>IV.14</small>Frontend de desarrollo en Vercel</a>
+  <a href="#prompt-supabase" data-section="prompt-supabase"><small>IV.15</small>Conexión y migraciones en Supabase</a>
+  <a href="#fallos" data-section="fallos"><small>IV.16</small>Diagnóstico de acceso a Grafana</a>
+  <a href="#prompt-metricas" data-section="prompt-metricas"><small>IV.17</small>Lectura de métricas de Grafana</a>
+  <a href="#datos" data-section="datos"><small>IV.18</small>Ejecuciones y tiempos para los resultados</a>
+</nav></details></aside><div class="article"><header class="article-title"><div class="kicker"><span class="symbol"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3.5h16a1.5 1.5 0 0 1 1.5 1.5v11a1.5 1.5 0 0 1-1.5 1.5H9L4 21v-3.5H3.5A1.5 1.5 0 0 1 2 16V5a1.5 1.5 0 0 1 2-1.5Z"/><path d="m7 8 3 2.5L7 13m6 0h4"/></svg></span> Anexo IV</div><h1>Uso de IA</h1><p>Consultas para investigar la configuración, el despliegue y la operación de KOSMO Lite. Los mensajes se presentan en versión reformulada o reconstruida a partir de las tareas del proyecto.</p></header>
+<div id="conversaciones" aria-hidden="true"></div>
+<section class="doc-section" id="automatizacion">
+  <div id="revision" aria-hidden="true"></div>
+  <header>
+    <span class="sec-num">IV.1</span>
+    <h2>Pipeline de integración continua</h2>
+    <a class="permalink" href="#automatizacion" aria-label="Enlace directo a Pipeline de integración continua"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>En el gráfico de Actions me salen todas las comprobaciones juntas. Hay forma de agrupar backend, frontend y generación sin cambiar lo que corre en paralelo?</li>
+    <li>Si falla una prueba del backend, quiero revisar qué va a mostrar CI summary. También me interesa ver si algún despliegue depende de los nombres de esos trabajos.</li>
+  </ul>
+</section>
+<section class="doc-section" id="prompt-reglas-pr">
+  <header>
+    <span class="sec-num">IV.2</span>
+    <h2>Reglas de pull requests en GitHub</h2>
+    <a class="permalink" href="#prompt-reglas-pr" aria-label="Enlace directo a Reglas de pull requests en GitHub"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Para develop quiero que los cambios entren por PR y pasen CI antes del merge. Dónde se configura eso y cómo sé qué nombre de comprobación tengo que marcar como obligatorio?</li>
+    <li>En main solo deberían llegar releases, hotfixes y cambios de documentación. Qué parte se controla con la protección de ramas y qué parte tendría que revisar el workflow?</li>
+    <li>Si alguien corrige un PR después de que ya tuvo aprobación, qué opción pide que la revisión se haga otra vez?</li>
+    <li>Quiero probar las reglas con un PR de documentación y otro de backend. Qué debería ver en cada uno para comprobar que CI summary toma en cuenta solo las tareas que corresponden?</li>
+  </ul>
+  <div class="sources">
+    <a href="https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches">Protección de ramas en GitHub</a>
+  </div>
+</section>
+<section class="doc-section" id="prompt-azure-boards">
+  <header>
+    <span class="sec-num">IV.3</span>
+    <h2>Trazabilidad con Azure Boards</h2>
+    <a class="permalink" href="#prompt-azure-boards" aria-label="Enlace directo a Trazabilidad con Azure Boards"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Las tareas están en Azure Boards y el código en GitHub. Dónde conecto el repositorio y qué permisos hacen falta en cada lado?</li>
+    <li>Quiero comprobar el vínculo con una tarea de prueba. Pongo el AB# en el mensaje del commit, en la descripción del PR o en los dos?</li>
+    <li>CI me revisa el AB# del título, pero quiero confirmar si eso también aparece en Azure Boards. En qué parte de la tarea se ve el commit o el PR vinculado?</li>
+    <li>Si el PR ya tiene la referencia y no aparece en la tarea, qué reviso primero en la conexión y en el acceso al repositorio?</li>
+  </ul>
+  <div class="sources">
+    <a href="https://learn.microsoft.com/en-us/azure/devops/boards/github/connect-to-github?view=azure-devops">Conectar Azure Boards con GitHub</a>
+    <a href="https://learn.microsoft.com/en-us/azure/devops/boards/github/link-to-from-github?view=azure-devops">Referencias AB#</a>
+  </div>
+</section>
+<section class="doc-section" id="prompt-ci-entrega">
+  <header>
+    <span class="sec-num">IV.4</span>
+    <h2>Imágenes en GitHub Container Registry</h2>
+    <a class="permalink" href="#prompt-ci-entrega" aria-label="Enlace directo a Imágenes en GitHub Container Registry"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Quiero seguir una versión desde CI hasta GHCR. Dónde veo con qué commit se publicó la imagen y cómo se juntan las variantes AMD64 y ARM64?</li>
+    <li>Si al fusionar a main queda otro SHA, cómo puedo comprobar que producción descarga la misma versión que probamos en staging?</li>
+  </ul>
+</section>
+<section class="doc-section" id="prompt-ec2">
+  <header>
+    <span class="sec-num">IV.5</span>
+    <h2>Encendido de staging en AWS EC2</h2>
+    <a class="permalink" href="#prompt-ec2" aria-label="Enlace directo a Encendido de staging en AWS EC2"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Cuando se manda un cambio a release, quiero ver cómo detecta Actions si la EC2 está apagada y en qué momento ya se puede conectar.</li>
+    <li>La IP cambia al prenderla otra vez. Me ayudas a revisar cómo saber la IP nueva usando el ID de la instancia y qué permisos necesita el rol de GitHub?</li>
+  </ul>
+</section>
+<section class="doc-section" id="prompt-iam">
+  <header>
+    <span class="sec-num">IV.6</span>
+    <h2>Roles y permisos de AWS IAM</h2>
+    <a class="permalink" href="#prompt-iam" aria-label="Enlace directo a Roles y permisos de AWS IAM"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Estoy leyendo sobre grupos y roles de IAM. Para que Actions pueda iniciar la EC2 con OIDC, cuál corresponde usar?</li>
+    <li>En el rol me salen una política de confianza y otra de permisos. En cuál se especifica qué repositorio puede usarlo y en cuál se pone lo que puede hacer con EC2?</li>
+    <li>Quiero limitar el rol a lo que usa staging. Qué permisos sirven para consultar el estado, prender la instancia y quitar el acceso temporal cuando termina el flujo?</li>
+    <li>Si AWS devuelve AccessDenied al arrancar la instancia, dónde veo si el flujo pudo asumir el rol o si lo que faltó fue el permiso para esa operación?</li>
+  </ul>
+  <div class="sources">
+    <a href="https://docs.github.com/en/actions/how-tos/secure-your-work/security-harden-deployments/oidc-in-aws">OIDC en AWS desde GitHub Actions</a>
+  </div>
+</section>
+<section class="doc-section" id="prompt-grupo-seguridad">
+  <header>
+    <span class="sec-num">IV.7</span>
+    <h2>Grupo de seguridad de EC2</h2>
+    <a class="permalink" href="#prompt-grupo-seguridad" aria-label="Enlace directo a Grupo de seguridad de EC2"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Tengo dos IP en los registros, la de EC2 y la del ejecutor de GitHub. Cuál se pone como origen en la regla de entrada para el SSH?</li>
+    <li>Qué significa el /32 al final de la IP y cómo compruebo en el grupo de seguridad que quedó autorizada solo esa dirección?</li>
+    <li>Quiero revisar el caso en que el paso de conexión falle. Dónde compruebo que la regla temporal se borró igual?</li>
+  </ul>
+  <div class="sources">
+    <a href="https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/security-group-rules-reference.html">Reglas de grupos de seguridad de EC2</a>
+  </div>
+</section>
+<section class="doc-section" id="prompt-ssh">
+  <header>
+    <span class="sec-num">IV.8</span>
+    <h2>Acceso SSH y apagado de staging</h2>
+    <a class="permalink" href="#prompt-ssh" aria-label="Enlace directo a Acceso SSH y apagado de staging"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>La máquina ya prende pero falla SSH. Cómo puedo distinguir si es el grupo de seguridad, la clave o la huella del servidor?</li>
+    <li>Quiero saber cómo se comprueba que se quitó el acceso temporal si falla el despliegue.</li>
+    <li>Si se cierra un PR viejo mientras estamos probando otra versión, podría apagarse staging? Quiero revisar cómo dejar ese apagado como un paso aparte.</li>
+    <li>Para preparar el acceso, qué parte de la clave queda en authorized_keys y qué parte guarda GitHub como secreto?</li>
+    <li>Cómo puedo comprobar la huella que espera el pipeline antes de la primera conexión? Quiero usar la huella que veo desde la consola del servidor.</li>
+  </ul>
+</section>
+<section class="doc-section" id="prompt-secretos">
+  <header>
+    <span class="sec-num">IV.9</span>
+    <h2>Secretos y variables de GitHub Actions</h2>
+    <a class="permalink" href="#prompt-secretos" aria-label="Enlace directo a Secretos y variables de GitHub Actions"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Staging y producción tienen usuarios, llaves y destinos distintos. Cómo organizo los secretos para que cada job tome los de su entorno?</li>
+    <li>Para mi lista de configuración, cuáles van como secretos y cuáles pueden quedar como variables? Estoy separando la clave privada, la huella SSH y el ID de EC2.</li>
+    <li>Cómo reviso si el flujo recibió un secreto sin imprimir la clave en el log?</li>
+  </ul>
+</section>
+<section class="doc-section" id="prompt-oracle">
+  <header>
+    <span class="sec-num">IV.10</span>
+    <h2>Despliegue en Oracle Cloud</h2>
+    <a class="permalink" href="#prompt-oracle" aria-label="Enlace directo a Despliegue en Oracle Cloud"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Para el despliegue en Oracle quiero entender el orden. Primero se descargan las imágenes, luego corre Alembic y después se levantan los contenedores?</li>
+    <li>Una vez que Compose termina, qué puedo revisar desde afuera para saber si responden la portada y la API?</li>
+    <li>Antes de recrear los contenedores quiero revisar qué carpetas y volúmenes usa Compose. Dónde veo cuáles conservan información si se reemplaza un servicio?</li>
+  </ul>
+</section>
+<section class="doc-section" id="prompt-aprobacion">
+  <header>
+    <span class="sec-num">IV.11</span>
+    <h2>Aprobación del despliegue en producción</h2>
+    <a class="permalink" href="#prompt-aprobacion" aria-label="Enlace directo a Aprobación del despliegue en producción"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Quiero que GitHub pida autorización antes de que el job se conecte a Oracle. En qué parte se configura el revisor de Production y dónde se ve quién aprobó?</li>
+    <li>Una cosa es aprobar el PR a main y otra aprobar la instalación en Oracle. Cómo puedo distinguir las dos decisiones al revisar una ejecución?</li>
+  </ul>
+</section>
+<section class="doc-section" id="prompt-nginx">
+  <header>
+    <span class="sec-num">IV.12</span>
+    <h2>Dominios, Cloudflare y Nginx</h2>
+    <a class="permalink" href="#prompt-nginx" aria-label="Enlace directo a Dominios, Cloudflare y Nginx"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Me ayudas a dibujar por dónde pasa una petición desde el dominio hasta la web? Quiero ubicar qué hace el túnel de Cloudflare y en qué punto Nginx manda las llamadas de la API al backend.</li>
+  </ul>
+</section>
+<section class="doc-section" id="prompt-render">
+  <header>
+    <span class="sec-num">IV.13</span>
+    <h2>Backend de desarrollo en Render</h2>
+    <a class="permalink" href="#prompt-render" aria-label="Enlace directo a Backend de desarrollo en Render"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Dónde puedo ver si Render publicó el mismo commit que entró a develop? Quiero distinguir si el problema fue al migrar la base o cuando arrancó el backend.</li>
+    <li>Render tiene su propio despliegue automático. Cómo compruebo si está tomando el commit por su cuenta o si el que sigo es el que inició el workflow?</li>
+  </ul>
+</section>
+<section class="doc-section" id="prompt-vercel">
+  <header>
+    <span class="sec-num">IV.14</span>
+    <h2>Frontend de desarrollo en Vercel</h2>
+    <a class="permalink" href="#prompt-vercel" aria-label="Enlace directo a Frontend de desarrollo en Vercel"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Ya abre la web en Vercel pero las llamadas se siguen yendo a localhost. En qué momento Next.js toma el valor de NEXT_PUBLIC_API_URL?</li>
+    <li>Ya cambié la URL para que apunte a Render. Cómo veo en el navegador si tomó la dirección nueva y si lo que queda es un problema de CORS?</li>
+    <li>Qué variables de Vercel llegan al navegador y cuáles conviene dejar solo en el backend? Quiero revisar eso antes de publicar otra vez.</li>
+  </ul>
+</section>
+<section class="doc-section" id="prompt-supabase">
+  <header>
+    <span class="sec-num">IV.15</span>
+    <h2>Conexión y migraciones en Supabase</h2>
+    <a class="permalink" href="#prompt-supabase" aria-label="Enlace directo a Conexión y migraciones en Supabase"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Para conectar Render con Supabase y correr Alembic desde Actions, cuándo sirve la conexión directa y cuándo conviene el pooler?</li>
+    <li>Antes de correr la migración quiero verificar que estoy apuntando a la base de desarrollo. Qué puedo revisar sin pegar la cadena de conexión?</li>
+    <li>Si la conexión funciona desde Render pero Alembic falla en Actions, por dónde reviso si es un tema de red, del puerto o del usuario de la base?</li>
+  </ul>
+</section>
+<section class="doc-section" id="fallos">
+  <div id="prompt-grafana" aria-hidden="true"></div>
+  <header>
+    <span class="sec-num">IV.16</span>
+    <h2>Diagnóstico de acceso a Grafana</h2>
+    <a class="permalink" href="#fallos" aria-label="Enlace directo a Diagnóstico de acceso a Grafana"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>KOSMO abre normal pero Grafana me da 502. Me ayudas a ver por dónde empezar para saber si no responde el contenedor o si el fallo está en el túnel?</li>
+    <li>Si Grafana responde desde el servidor, dónde reviso a qué puerto está llegando el tráfico del dominio?</li>
+  </ul>
+</section>
+<section class="doc-section" id="prompt-metricas">
+  <header>
+    <span class="sec-num">IV.17</span>
+    <h2>Lectura de métricas de Grafana</h2>
+    <a class="permalink" href="#prompt-metricas" aria-label="Enlace directo a Lectura de métricas de Grafana"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>El panel marca 67 errores aunque ahora no estamos probando. Quiero revisar qué respuestas cuenta, de qué intervalo salen y si las comprobaciones automáticas también entran ahí.</li>
+    <li>Para comprobar ese número, qué puedo comparar entre la consulta del panel y los registros de Nginx y del backend?</li>
+    <li>Tengo una hora de CPU y RAM. Qué puedo describir con esa captura y qué datos me faltarían para relacionarla con el tráfico?</li>
+  </ul>
+</section>
+<section class="doc-section" id="datos">
+  <div id="prompt-mediciones" aria-hidden="true"></div>
+  <header>
+    <span class="sec-num">IV.18</span>
+    <h2>Ejecuciones y tiempos para los resultados</h2>
+    <a class="permalink" href="#datos" aria-label="Enlace directo a Ejecuciones y tiempos para los resultados"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m9 15 6-6m-8 4-2 2a3.5 3.5 0 0 0 5 5l3-3m-2-10 3-3a3.5 3.5 0 0 1 5 5l-2 2"/></svg></a>
+  </header>
+  <ul class="prompt-messages" role="list">
+    <li>Para el capítulo de resultados quiero fijar un periodo y quedarme con el último intento de cada ejecución. Qué campos de GitHub Actions guardo para poder comprobar después cómo armé la muestra?</li>
+    <li>Tengo seis trabajos de construcción que se cruzan en el tiempo. Qué horas comparo para saber cuánto tardó toda la etapa?</li>
+    <li>Cómo conviene dejar el CSV para poder recalcular los tiempos de construcción, despliegue y prueba de humo por separado?</li>
+  </ul>
+</section>
+<a class="next-page" href="index.html#anexos"><small>Portada</small><strong>Volver al índice de anexos</strong></a></div></div></main><footer><div class="wrap foot"><div><a class="brand" href="index.html" aria-label="KOSMO Lite, portada"><img width="33" height="33" src="assets/kosmo.png" alt=""><span>KOSMO <b>Lite</b></span></a><p>Escuela Politécnica Nacional · Ingeniería de Software</p></div><div class="foot-right"><span>Trabajo de Integración Curricular · 2026</span><a href="#principal">Volver al inicio de la página ↑</a></div></div></footer><dialog id="buscar" aria-labelledby="titulo-buscar"><div class="dialog-head"><h2 id="titulo-buscar">Buscar en los anexos</h2><button type="button" class="dialog-close" aria-label="Cerrar búsqueda"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5 5 14 14M5 19 19 5"/></svg></button></div><label class="field"><svg aria-hidden="true" focusable="false" class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="consulta" type="search" placeholder="Busca un apartado, herramienta o ejecución…" aria-label="Término de búsqueda" autocomplete="off"></label><p id="search-count" aria-live="polite"></p><ul id="hits"></ul></dialog></body></html>

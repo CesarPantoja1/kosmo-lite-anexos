@@ -35,9 +35,80 @@
   }
   const nav=document.querySelector('.docnav');
   if(nav){ const mobile=matchMedia('(max-width:760px)'); const fold=()=>{nav.open=!mobile.matches;};fold();mobile.addEventListener('change',fold);nav.addEventListener('click',e=>{if(mobile.matches&&e.target.closest('a'))nav.open=false;});}
-  const toc=[...document.querySelectorAll('[data-section]')];
-  function setActive(){const here=toc.filter(a=>document.getElementById(a.dataset.section).getBoundingClientRect().top<=140).at(-1)||toc[0];for(const a of toc)a.classList.toggle('active',a===here);}
-  if(toc.length){setActive();let pending=false;addEventListener('scroll',()=>{if(!pending){pending=true;requestAnimationFrame(()=>{pending=false;setActive();});}}, {passive:true});}
+  const evidenceLinks = document.querySelectorAll('.evidence figure > a');
+  if (evidenceLinks.length && typeof document.createElement('dialog').showModal === 'function') {
+    const viewer = document.createElement('dialog');
+    viewer.className = 'evidence-viewer';
+    viewer.setAttribute('aria-labelledby', 'evidence-title');
+    viewer.innerHTML = `
+      <div class="evidence-viewer-layout">
+        <header class="evidence-toolbar">
+          <h2 id="evidence-title"></h2>
+          <button type="button" autofocus>Cerrar <span aria-hidden="true">×</span></button>
+        </header>
+        <div class="evidence-stage"><img alt=""></div>
+        <div class="evidence-caption">
+          <p></p>
+          <a target="_blank" rel="noopener">Abrir original <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>`;
+    document.body.append(viewer);
+
+    const title = viewer.querySelector('h2');
+    const closeButton = viewer.querySelector('button');
+    const image = viewer.querySelector('img');
+    const caption = viewer.querySelector('p');
+    const original = viewer.querySelector('a');
+    let opener;
+
+    for (const link of evidenceLinks) {
+      link.setAttribute('aria-haspopup', 'dialog');
+      link.addEventListener('click', event => {
+        if (event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        const preview = link.querySelector('img');
+        const figure = link.closest('figure');
+        title.textContent = link.getAttribute('aria-label')?.replace(/^Abrir captura completa: /, '') || 'Evidencia ampliada';
+        caption.textContent = figure.querySelector('figcaption').textContent;
+        image.alt = preview.alt;
+        image.src = link.href;
+        original.href = link.href;
+        opener = link;
+        viewer.showModal();
+      });
+    }
+
+    closeButton.addEventListener('click', () => viewer.close());
+    viewer.addEventListener('click', event => {
+      if (event.target === viewer) viewer.close();
+    });
+    viewer.addEventListener('close', () => {
+      image.removeAttribute('src');
+      opener?.focus({preventScroll: true});
+    });
+  }
+
+  const toc = [...document.querySelectorAll('[data-section]')];
+  function setActive() {
+    const pageEnd = scrollY > 0 && Math.ceil(scrollY + innerHeight) >= document.documentElement.scrollHeight;
+    const current = pageEnd
+      ? toc.at(-1)
+      : toc.filter(link => document.getElementById(link.dataset.section).getBoundingClientRect().top <= 140).at(-1) || toc[0];
+    for (const link of toc) link.classList.toggle('active', link === current);
+  }
+  if (toc.length) {
+    setActive();
+    let pending = false;
+    addEventListener('scroll', () => {
+      if (pending) return;
+      pending = true;
+      requestAnimationFrame(() => {
+        pending = false;
+        setActive();
+      });
+    }, {passive: true});
+    addEventListener('resize', setActive);
+  }
   const bar=document.querySelector('.run-filters');
   if(bar){const table=document.querySelector('.run-table'), rows=[...document.querySelectorAll('#run-rows tr')],flow=bar.querySelector('#flow'),state=bar.querySelector('#state');
     bar.hidden=false;
