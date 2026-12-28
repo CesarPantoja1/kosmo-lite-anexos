@@ -1,0 +1,9 @@
+﻿Inicio estimado Ecuador;Respuesta Ecuador;Método;Operación;HTTP;Duración ms
+;15:35:59.898;POST;projects;201;
+15:36:07.969;15:36:24.804;POST;projects/discovery;200;16834.761
+15:37:50.501;15:38:03.532;POST;projects/features;200;13030.609
+15:36:00.009;15:38:06.586;POST;projects/github/push;200;126577.189
+15:39:26.053;15:39:55.120;POST;features/requirements/generate;200;29066.432
+15:41:30.289;15:41:30.551;POST;implementations;202;262.077
+15:52:05.887;15:53:04.671;POST;projects/deploy;502;58784.103
+15:53:08.801;15:54:06.912;POST;projects/deploy;502;58111.175

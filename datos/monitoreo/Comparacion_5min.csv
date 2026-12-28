@@ -1,0 +1,6 @@
+﻿Indicador;Referencia media;Media de los primeros 5 min de implementación;Diferencia entre medias en la misma unidad;Referencia máxima;Máximo de los primeros 5 min de implementación;Hora del máximo de implementación;Recuperación media;Diferencia recuperación-referencia;Recuperación máxima;Hora del máximo de recuperación;Unidad de las diferencias;Última lectura de recuperación;Primera lectura bajo el máximo de reposo hasta el fin;Tiempo desde el inicio de recuperación (s);Lecturas seguidas hasta el fin
+CPU móvil de 1 min (%);5,624;25,727;20,103;7,117;33,644;15:42:30;8,724;3,100;37,222;15:54:15;puntos porcentuales;5,333;15:55:00;45;18
+CPU móvil de 5 min (%);5,549;19,557;14,008;5,742;28,148;15:46:30;16,459;10,910;27,310;15:54:15;puntos porcentuales;5,575;15:59:15;300;1
+RAM del servidor (GiB);5,068;6,468;1,400;5,099;6,987;15:42:30;5,345;0,277;6,370;15:54:15;GiB;5,297;;;
+OpenCode disponible (MiB, cobertura variable);30,430;1185,097;;44,141;1609,590;15:45:15;316,478;;782,281;15:55:30;MiB;29,813;;;
+Ejecutor de código (MiB);423,676;516,116;92,440;423,676;521,754;15:44:15;546,759;123,083;558,086;15:57:15;MiB;545,613;;;

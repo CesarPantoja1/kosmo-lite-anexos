@@ -1,0 +1,7 @@
+﻿Hora UTC;Hora Ecuador;Evento;Duración informada (ms);Estado o motivo breve;Operaciones
+20:41:30.554021Z;15:41:30.554;codegen.task_started;;;
+20:41:30.923606Z;15:41:30.923;codegen.pipeline_started;;;
+20:41:37.529695Z;15:41:37.529;analyze_integration.completed;;;
+20:46:49.464547Z;15:46:49.464;codegen.fallback_plan_used;;;6
+20:50:59.584963Z;15:50:59.584;codegen.pipeline_completed;;;
+20:51:21.831666Z;15:51:21.831;codegen.task_finished;;;

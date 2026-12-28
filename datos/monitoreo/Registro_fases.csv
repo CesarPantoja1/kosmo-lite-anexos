@@ -1,0 +1,13 @@
+﻿Etapa;Actividad;Inicio UTC;Fin UTC;Inicio Ecuador;Fin Ecuador;Origen;Duración (ms);HTTP
+01;Reposo sin interacción del participante;2026-12-28T20:29:45.000Z;2026-12-28T20:34:45.000Z;15:29:45.000;15:34:45.000;Grafana;300000,000;
+02;Creación del proyecto (respuesta);2026-12-28T20:35:59.898Z;;15:35:59.898;;Actividad_API.csv;;201
+02a;Envío a GitHub en paralelo;2026-12-28T20:36:00.009Z;2026-12-28T20:38:06.586Z;15:36:00.009;15:38:06.586;Actividad_API.csv (inicio estimado);126577,189;200
+03;Descubrimiento;2026-12-28T20:36:07.969Z;2026-12-28T20:36:24.804Z;15:36:07.969;15:36:24.804;Actividad_API.csv (inicio estimado);16834,761;200
+04;Funcionalidades;2026-12-28T20:37:50.501Z;2026-12-28T20:38:03.532Z;15:37:50.501;15:38:03.532;Actividad_API.csv (inicio estimado);13030,609;200
+05;Requisitos;2026-12-28T20:39:26.053Z;2026-12-28T20:39:55.120Z;15:39:26.053;15:39:55.120;Actividad_API.csv (inicio estimado);29066,432;200
+06;Aceptación de la implementación;2026-12-28T20:41:30.289Z;2026-12-28T20:41:30.551Z;15:41:30.289;15:41:30.551;Actividad_API.csv (inicio estimado);262,077;202
+07;Tarea de implementación;2026-12-28T20:41:30.554021Z;2026-12-28T20:51:21.831666Z;15:41:30.554021;15:51:21.831666;Hitos_primera_funcionalidad.csv;591277,645;
+07a;Generación y validación dentro de la tarea;2026-12-28T20:41:30.923606Z;2026-12-28T20:50:59.584963Z;15:41:30.923606;15:50:59.584963;Hitos_primera_funcionalidad.csv;568661,357;
+08a;Primer intento de despliegue;2026-12-28T20:52:05.887Z;2026-12-28T20:53:04.671Z;15:52:05.887;15:53:04.671;Actividad_API.csv (inicio estimado);58784,103;502
+08b;Segundo intento de despliegue;2026-12-28T20:53:08.801Z;2026-12-28T20:54:06.912Z;15:53:08.801;15:54:06.912;Actividad_API.csv (inicio estimado);58111,175;502
+09;Recuperación observada;2026-12-28T20:54:15.000Z;2026-12-28T20:59:15.000Z;15:54:15.000;15:59:15.000;Grafana;300000,000;
