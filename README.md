@@ -18,6 +18,10 @@ Sitio estático en español para acompañar el Trabajo de Integración Curricula
 
 Los enlaces de evidencia de GitHub están sujetos a los permisos y a la retención de registros del repositorio original.
 
+## Comparación de las duraciones en pruebas
+
+El [anexo II.4](ejecuciones.html#comparacion-26) conserva las 48 instalaciones en AWS EC2 y su mediana de 89 s. El [archivo de 26 pares](datos/comparacion_26_ejecuciones.csv) se deriva de [mediciones por etapa](datos/mediciones.csv). Cada registro de `staging_build_6` se unió a su registro de `staging_deploy` mediante `id_ejecucion`, `intento` y `revision`. Las medianas de `construccion_s` e `instalacion_pruebas_s` son 100,5 y 87,5 s. Las 15 instalaciones de producción se analizaron por separado.
+
 ## Verificación del piloto
 
 El [anexo III.5](https://cesarpantoja1.github.io/kosmo-lite-anexos/operacion.html#piloto) documenta la generación de una funcionalidad el 28 de diciembre de 2026. Las [119 lecturas](datos/monitoreo/Muestras_consolidadas.csv) abarcan de 15:29:45 a 15:59:15 en Ecuador continental (UTC−05:00). La captura de una hora en III.3 es una observación independiente. El piloto tampoco modifica el corte de las 949 ejecuciones de GitHub Actions.
